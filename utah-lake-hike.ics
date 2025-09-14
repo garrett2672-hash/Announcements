@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Announcements//EN
+PRODID:-//Announcements//Utah Lake Hike//EN
 BEGIN:VEVENT
 UID:utah-lake-hike-20250915@announcements
 DTSTAMP:20250914T200000Z
@@ -9,5 +9,9 @@ DTEND:20250916T020000Z
 SUMMARY:Utah Lake Hike
 DESCRIPTION:Meet at green benches at 6:30pm for rides. Snacks/drinks provided.
 LOCATION:Utah Lake Shoreline Trail, Vineyard, UT
+ORGANIZER;CN=YSA 6th Stake:mailto:noreply@ysa6.org
+SEQUENCE:0
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
